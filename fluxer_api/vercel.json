@@ -1,5 +1,85 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "services": {},
-  "rewrites": []
+  "services": {
+    "app": {
+      "root": ".",
+      "framework": "vite"
+    },
+    "fluxer_admin": {
+      "root": "fluxer_admin",
+      "runtime": "rust"
+    },
+    "fluxer_api": {
+      "root": "fluxer_api",
+      "runtime": "container"
+    },
+    "fluxer_app_proxy": {
+      "root": "fluxer_app_proxy",
+      "runtime": "rust"
+    },
+    "fluxer_docs": {
+      "root": "fluxer_docs",
+      "framework": "astro"
+    },
+    "fluxer_gifs": {
+      "root": "fluxer_gifs",
+      "runtime": "rust"
+    },
+    "fluxer_media_proxy": {
+      "root": "fluxer_media_proxy",
+      "runtime": "rust"
+    },
+    "fluxer_messages": {
+      "root": "fluxer_messages",
+      "runtime": "rust"
+    },
+    "fluxer_push": {
+      "root": "fluxer_push",
+      "runtime": "rust"
+    },
+    "fluxer_rexctl": {
+      "root": "fluxer_rexctl",
+      "runtime": "go"
+    },
+    "fluxer_server": {
+      "root": "fluxer_server",
+      "runtime": "rust"
+    },
+    "fluxer_snowflakes": {
+      "root": "fluxer_snowflakes",
+      "runtime": "rust"
+    },
+    "fluxer_stage_relay": {
+      "root": "fluxer_stage_relay",
+      "runtime": "go"
+    },
+    "fluxer_unfurl": {
+      "root": "fluxer_unfurl",
+      "runtime": "rust"
+    },
+    "fluxer_users": {
+      "root": "fluxer_users",
+      "runtime": "rust"
+    },
+    "ci": {
+      "root": "tools/ci",
+      "runtime": "rust"
+    },
+    "dev": {
+      "root": "tools/dev",
+      "runtime": "rust"
+    },
+    "fonts": {
+      "root": "tools/fonts",
+      "runtime": "python"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "app"
+      }
+    }
+  ]
 }
