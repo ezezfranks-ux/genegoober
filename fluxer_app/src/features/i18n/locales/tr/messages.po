@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-12 11:17+0200\n"
-"PO-Revision-Date: 2026-12-07 02:27+0000\n"
-"Last-Translator: Hampus <hampus@fluxer.com>\n"
+"PO-Revision-Date: 2026-12-07 20:11+0000\n"
+"Last-Translator: y4ee <liquidthunderbird@gmail.com>\n"
 "Language-Team: Turkish <https://weblate.fluxer.tools/projects/fluxer/app/tr/>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
@@ -19297,7 +19297,7 @@ msgstr "H.265 (etkinleştirme gerekir)"
 #. Toast shown right after a stage listener raises their hand while a stage moderator is in the stage.
 #: src/features/voice/commands/StageCommands.ts
 msgid "Hand raised. A stage moderator can invite you to speak."
-msgstr "El kaldırıldı. Bir sahne moderatörü sizi konuşmaya davet edebilir."
+msgstr "El kaldırıldı. Bir sahne moderatörü seni konuşmaya davet edebilir."
 
 #. Toast shown right after a stage listener raises their hand while nobody who can invite them to speak is in the stage.
 #: src/features/voice/commands/StageCommands.ts
@@ -35160,7 +35160,7 @@ msgstr "Kayıtlı medyayı ifade otomatik tamamlamada göster"
 #: src/features/voice/components/bottomsheets/VoiceSettingsBottomSheets.tsx
 #: src/features/voice/components/VoiceSettingsMenus.tsx
 msgid "Show screen share previews"
-msgstr ""
+msgstr "Ekran paylaşımı ön izlemelerini göster"
 
 #. Short label for an advanced message input preference.
 #. Short label in the channel and chat textarea plus menu. Keep it concise.
@@ -45197,7 +45197,7 @@ msgstr "Topluluğa özel profilinizi düzenliyorsunuz. Bu profil yalnızca bu to
 #. Text in the dialog shown the first time someone joins a stage channel, under the title. Raise hand is the name of the button that raises your hand.
 #: src/features/voice/utils/StageMessageDescriptors.ts
 msgid "You are here to listen for now. Raise your hand if you want to say something, and a moderator can bring you up."
-msgstr "Şimdilik dinlemek için buradasınız. Bir şey söylemek isterseniz elinizi kaldırın, bir moderatör sizi sahneye alabilir."
+msgstr "Şimdilik dinlemek için buradasın. Bir şey söylemek istersen elini kaldır, bir moderatör seni sahneye alabilir."
 
 #. Button on the stage card at the top of the channel list, shown as unavailable while you are connected to the stage as a listener, its screen is open and there is nothing to do.
 #: src/features/voice/utils/StageMessageDescriptors.ts
@@ -45351,7 +45351,7 @@ msgstr "En fazla {count} etiket seçebilirsiniz."
 #. Tooltip and toast for the hand button of a stage listener while nobody has started the stage yet. Hands can only be raised in a live stage.
 #: src/features/voice/utils/StageMessageDescriptors.ts
 msgid "You can raise your hand once the stage is live."
-msgstr "Sahne canlı olduğunda elinizi kaldırabilirsiniz."
+msgstr "Sahne canlı olduğunda elini kaldırabilirsin."
 
 #: src/features/app/components/dialogs/components/plutonium/RefundsSection.tsx
 msgid "You can refund again after {cooldownEndsOn}. Contact support for billing issues."
